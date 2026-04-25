@@ -1,6 +1,6 @@
 # PoYo ClawHub Skills
 
-ClawHub skills for PoYo AI models, including FLUX.2, GPT Image 1.5, GPT-4o Image, Sora 2, Kling, Hailuo 02, Nano Banana, Seedream, Veo 3.1, Wan Animate, and other image and video generation workflows.
+ClawHub skills for PoYo AI models, including FLUX.2, GPT Image 1.5, GPT Image 2, GPT-4o Image, Sora 2, Kling, Hailuo 02, Nano Banana, Seedream, Veo 3.1, Wan Animate, and other image and video generation workflows.
 
 ## Overview
 
@@ -17,6 +17,7 @@ Each skill is focused on one model family and includes:
 - `poyo-flux-2`
 - `poyo-gpt-4o-image`
 - `poyo-gpt-image-1-5`
+- `poyo-gpt-image-2`
 - `poyo-grok-imagine`
 - `poyo-grok-imagine-image`
 - `poyo-hailuo-02`
@@ -27,6 +28,7 @@ Each skill is focused on one model family and includes:
 - `poyo-nano-banana-2`
 - `poyo-seedance-1-0-pro`
 - `poyo-seedance-1-5-pro`
+- `poyo-seedance-2`
 - `poyo-seedream-4-5`
 - `poyo-seedream-5-0-lite`
 - `poyo-sora-2`
@@ -38,8 +40,8 @@ Each skill is focused on one model family and includes:
 
 ## Model Coverage
 
-- Image generation and editing: FLUX.2, GPT Image 1.5, GPT-4o Image, Grok Imagine Image, Nano Banana, Nano Banana 2, Seedream 4.5, Seedream 5.0 Lite, Z-Image
-- Video generation: Grok Imagine, Hailuo 02, Kling 2.6, Kling 3.0, Seedance 1.0 Pro, Seedance 1.5 Pro, Sora 2, Sora 2 Pro, Veo 3.1, Wan 2.6
+- Image generation and editing: FLUX.2, GPT Image 1.5, GPT Image 2, GPT-4o Image, Grok Imagine Image, Nano Banana, Nano Banana 2, Seedream 4.5, Seedream 5.0 Lite, Z-Image
+- Video generation: Grok Imagine, Hailuo 02, Kling 2.6, Kling 3.0, Seedance 1.0 Pro, Seedance 1.5 Pro, Seedance 2, Sora 2, Sora 2 Pro, Veo 3.1, Wan 2.6
 - Motion and character workflows: Kling 2.6 Motion Control, Wan Animate
 
 ## Notes
